@@ -1,0 +1,14 @@
+{
+  "name": "truthguard-ai",
+  "version": "1.0.0",
+  "description": "AI Hallucination Detection and Verification System",
+  "scripts": {
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\"",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
